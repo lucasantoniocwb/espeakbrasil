@@ -1,0 +1,277 @@
+# bandeiras.txt  --  os nomes das bandeiras de países e regiões.
+#
+# Arquivo EDITÁVEL (UTF-8). Uma entrada por linha, no formato:
+#     <bandeira><TAB><texto>
+# Linhas em branco e linhas iniciadas por # são ignoradas. Se uma bandeira aparece
+# mais de uma vez, vale a última linha.
+#
+# Uma bandeira de país não é um caractere só: são duas "letras regionais" que,
+# juntas, dão a sigla do país (B e R formam o Brasil). Inglaterra, Escócia e País
+# de Gales usam a bandeira preta seguida de etiquetas invisíveis. Por isso as
+# bandeiras são trocadas pelo nome, entre espaços, antes do descricoes.dic, que
+# descreve um caractere por vez e nunca as vê. Bandeira que não está aqui chega ao
+# descricoes.dic como as letras regionais soltas, que viram espaço.
+# Origem: tabelas do NVDA (GPL versão 2 ou posterior; nomes da CLDR, Unicode).
+# Para valer, recompile o aplicativo: este arquivo vai embutido nele.
+#
+🇦🇨	bandeira: Ilha de Ascensão
+🇦🇩	bandeira: Andorra
+🇦🇪	bandeira: Emirados Árabes Unidos
+🇦🇫	bandeira: Afeganistão
+🇦🇬	bandeira: Antígua e Barbuda
+🇦🇮	bandeira: Anguila
+🇦🇱	bandeira: Albânia
+🇦🇲	bandeira: Armênia
+🇦🇴	bandeira: Angola
+🇦🇶	bandeira: Antártida
+🇦🇷	bandeira: Argentina
+🇦🇸	bandeira: Samoa Americana
+🇦🇹	bandeira: Áustria
+🇦🇺	bandeira: Austrália
+🇦🇼	bandeira: Aruba
+🇦🇽	bandeira: Ilhas Aland
+🇦🇿	bandeira: Azerbaijão
+🇧🇦	bandeira: Bósnia e Herzegovina
+🇧🇧	bandeira: Barbados
+🇧🇩	bandeira: Bangladesh
+🇧🇪	bandeira: Bélgica
+🇧🇫	bandeira: Burquina Faso
+🇧🇬	bandeira: Bulgária
+🇧🇭	bandeira: Barein
+🇧🇮	bandeira: Burundi
+🇧🇯	bandeira: Benin
+🇧🇱	bandeira: São Bartolomeu
+🇧🇲	bandeira: Bermudas
+🇧🇳	bandeira: Brunei
+🇧🇴	bandeira: Bolívia
+🇧🇶	bandeira: Países Baixos Caribenhos
+🇧🇷	bandeira: Brasil
+🇧🇸	bandeira: Bahamas
+🇧🇹	bandeira: Butão
+🇧🇻	bandeira: Ilha Bouvet
+🇧🇼	bandeira: Botsuana
+🇧🇾	bandeira: Bielorrússia
+🇧🇿	bandeira: Belize
+🇨🇦	bandeira: Canadá
+🇨🇨	bandeira: Ilhas Cocos (Keeling)
+🇨🇩	bandeira: Congo - Kinshasa
+🇨🇫	bandeira: República Centro-Africana
+🇨🇬	bandeira: República do Congo
+🇨🇭	bandeira: Suíça
+🇨🇮	bandeira: Costa do Marfim
+🇨🇰	bandeira: Ilhas Cook
+🇨🇱	bandeira: Chile
+🇨🇲	bandeira: Camarões
+🇨🇳	bandeira: China
+🇨🇴	bandeira: Colômbia
+🇨🇵	bandeira: Ilha de Clipperton
+🇨🇷	bandeira: Costa Rica
+🇨🇺	bandeira: Cuba
+🇨🇻	bandeira: Cabo Verde
+🇨🇼	bandeira: Curaçao
+🇨🇽	bandeira: Ilha Christmas
+🇨🇾	bandeira: Chipre
+🇨🇿	bandeira: Tchéquia
+🇩🇪	bandeira: Alemanha
+🇩🇬	bandeira: Diego Garcia
+🇩🇯	bandeira: Djibuti
+🇩🇰	bandeira: Dinamarca
+🇩🇲	bandeira: Dominica
+🇩🇴	bandeira: República Dominicana
+🇩🇿	bandeira: Argélia
+🇪🇦	bandeira: Ceuta e Melilla
+🇪🇨	bandeira: Equador
+🇪🇪	bandeira: Estônia
+🇪🇬	bandeira: Egito
+🇪🇭	bandeira: Saara Ocidental
+🇪🇷	bandeira: Eritreia
+🇪🇸	bandeira: Espanha
+🇪🇹	bandeira: Etiópia
+🇪🇺	bandeira: União Europeia
+🇫🇮	bandeira: Finlândia
+🇫🇯	bandeira: Fiji
+🇫🇰	bandeira: Ilhas Malvinas
+🇫🇲	bandeira: Micronésia
+🇫🇴	bandeira: Ilhas Faroé
+🇫🇷	bandeira: França
+🇬🇦	bandeira: Gabão
+🇬🇧	bandeira: Reino Unido
+🇬🇩	bandeira: Granada
+🇬🇪	bandeira: Geórgia
+🇬🇫	bandeira: Guiana Francesa
+🇬🇬	bandeira: Guernsey
+🇬🇭	bandeira: Gana
+🇬🇮	bandeira: Gibraltar
+🇬🇱	bandeira: Groenlândia
+🇬🇲	bandeira: Gâmbia
+🇬🇳	bandeira: Guiné
+🇬🇵	bandeira: Guadalupe
+🇬🇶	bandeira: Guiné Equatorial
+🇬🇷	bandeira: Grécia
+🇬🇸	bandeira: Ilhas Geórgia do Sul e Sandwich do Sul
+🇬🇹	bandeira: Guatemala
+🇬🇺	bandeira: Guam
+🇬🇼	bandeira: Guiné-Bissau
+🇬🇾	bandeira: Guiana
+🇭🇰	bandeira: Hong Kong, RAE da China
+🇭🇲	bandeira: Ilhas Heard e McDonald
+🇭🇳	bandeira: Honduras
+🇭🇷	bandeira: Croácia
+🇭🇹	bandeira: Haiti
+🇭🇺	bandeira: Hungria
+🇮🇨	bandeira: Ilhas Canárias
+🇮🇩	bandeira: Indonésia
+🇮🇪	bandeira: Irlanda
+🇮🇱	bandeira: Israel
+🇮🇲	bandeira: Ilha de Man
+🇮🇳	bandeira: Índia
+🇮🇴	bandeira: Território Britânico do Oceano Índico
+🇮🇶	bandeira: Iraque
+🇮🇷	bandeira: Irã
+🇮🇸	bandeira: Islândia
+🇮🇹	bandeira: Itália
+🇯🇪	bandeira: Jersey
+🇯🇲	bandeira: Jamaica
+🇯🇴	bandeira: Jordânia
+🇯🇵	bandeira: Japão
+🇰🇪	bandeira: Quênia
+🇰🇬	bandeira: Quirguistão
+🇰🇭	bandeira: Camboja
+🇰🇮	bandeira: Quiribati
+🇰🇲	bandeira: Comores
+🇰🇳	bandeira: São Cristóvão e Névis
+🇰🇵	bandeira: Coreia do Norte
+🇰🇷	bandeira: Coreia do Sul
+🇰🇼	bandeira: Kuwait
+🇰🇾	bandeira: Ilhas Cayman
+🇰🇿	bandeira: Cazaquistão
+🇱🇦	bandeira: Laos
+🇱🇧	bandeira: Líbano
+🇱🇨	bandeira: Santa Lúcia
+🇱🇮	bandeira: Liechtenstein
+🇱🇰	bandeira: Sri Lanka
+🇱🇷	bandeira: Libéria
+🇱🇸	bandeira: Lesoto
+🇱🇹	bandeira: Lituânia
+🇱🇺	bandeira: Luxemburgo
+🇱🇻	bandeira: Letônia
+🇱🇾	bandeira: Líbia
+🇲🇦	bandeira: Marrocos
+🇲🇨	bandeira: Mônaco
+🇲🇩	bandeira: Moldávia
+🇲🇪	bandeira: Montenegro
+🇲🇫	bandeira: São Martinho
+🇲🇬	bandeira: Madagascar
+🇲🇭	bandeira: Ilhas Marshall
+🇲🇰	bandeira: Macedônia do Norte
+🇲🇱	bandeira: Mali
+🇲🇲	bandeira: Mianmar (Birmânia)
+🇲🇳	bandeira: Mongólia
+🇲🇴	bandeira: Macau, RAE da China
+🇲🇵	bandeira: Ilhas Marianas do Norte
+🇲🇶	bandeira: Martinica
+🇲🇷	bandeira: Mauritânia
+🇲🇸	bandeira: Montserrat
+🇲🇹	bandeira: Malta
+🇲🇺	bandeira: Maurício
+🇲🇻	bandeira: Maldivas
+🇲🇼	bandeira: Malaui
+🇲🇽	bandeira: México
+🇲🇾	bandeira: Malásia
+🇲🇿	bandeira: Moçambique
+🇳🇦	bandeira: Namíbia
+🇳🇨	bandeira: Nova Caledônia
+🇳🇪	bandeira: Níger
+🇳🇫	bandeira: Ilha Norfolk
+🇳🇬	bandeira: Nigéria
+🇳🇮	bandeira: Nicarágua
+🇳🇱	bandeira: Países Baixos
+🇳🇴	bandeira: Noruega
+🇳🇵	bandeira: Nepal
+🇳🇷	bandeira: Nauru
+🇳🇺	bandeira: Niue
+🇳🇿	bandeira: Nova Zelândia
+🇴🇲	bandeira: Omã
+🇵🇦	bandeira: Panamá
+🇵🇪	bandeira: Peru
+🇵🇫	bandeira: Polinésia Francesa
+🇵🇬	bandeira: Papua-Nova Guiné
+🇵🇭	bandeira: Filipinas
+🇵🇰	bandeira: Paquistão
+🇵🇱	bandeira: Polônia
+🇵🇲	bandeira: São Pedro e Miquelão
+🇵🇳	bandeira: Ilhas Pitcairn
+🇵🇷	bandeira: Porto Rico
+🇵🇸	bandeira: Territórios palestinos
+🇵🇹	bandeira: Portugal
+🇵🇼	bandeira: Palau
+🇵🇾	bandeira: Paraguai
+🇶🇦	bandeira: Catar
+🇷🇪	bandeira: Reunião
+🇷🇴	bandeira: Romênia
+🇷🇸	bandeira: Sérvia
+🇷🇺	bandeira: Rússia
+🇷🇼	bandeira: Ruanda
+🇸🇦	bandeira: Arábia Saudita
+🇸🇧	bandeira: Ilhas Salomão
+🇸🇨	bandeira: Seicheles
+🇸🇩	bandeira: Sudão
+🇸🇪	bandeira: Suécia
+🇸🇬	bandeira: Singapura
+🇸🇭	bandeira: Santa Helena
+🇸🇮	bandeira: Eslovênia
+🇸🇯	bandeira: Svalbard e Jan Mayen
+🇸🇰	bandeira: Eslováquia
+🇸🇱	bandeira: Serra Leoa
+🇸🇲	bandeira: San Marino
+🇸🇳	bandeira: Senegal
+🇸🇴	bandeira: Somália
+🇸🇷	bandeira: Suriname
+🇸🇸	bandeira: Sudão do Sul
+🇸🇹	bandeira: São Tomé e Príncipe
+🇸🇻	bandeira: El Salvador
+🇸🇽	bandeira: Sint Maarten
+🇸🇾	bandeira: Síria
+🇸🇿	bandeira: Essuatíni
+🇹🇦	bandeira: Tristão da Cunha
+🇹🇨	bandeira: Ilhas Turcas e Caicos
+🇹🇩	bandeira: Chade
+🇹🇫	bandeira: Territórios Franceses do Sul
+🇹🇬	bandeira: Togo
+🇹🇭	bandeira: Tailândia
+🇹🇯	bandeira: Tadjiquistão
+🇹🇰	bandeira: Tokelau
+🇹🇱	bandeira: Timor-Leste
+🇹🇲	bandeira: Turcomenistão
+🇹🇳	bandeira: Tunísia
+🇹🇴	bandeira: Tonga
+🇹🇷	bandeira: Turquia
+🇹🇹	bandeira: Trinidad e Tobago
+🇹🇻	bandeira: Tuvalu
+🇹🇼	bandeira: Taiwan
+🇹🇿	bandeira: Tanzânia
+🇺🇦	bandeira: Ucrânia
+🇺🇬	bandeira: Uganda
+🇺🇲	bandeira: Ilhas Menores Distantes dos EUA
+🇺🇳	bandeira: Nações Unidas
+🇺🇸	bandeira: Estados Unidos
+🇺🇾	bandeira: Uruguai
+🇺🇿	bandeira: Uzbequistão
+🇻🇦	bandeira: Cidade do Vaticano
+🇻🇨	bandeira: São Vicente e Granadinas
+🇻🇪	bandeira: Venezuela
+🇻🇬	bandeira: Ilhas Virgens Britânicas
+🇻🇮	bandeira: Ilhas Virgens Americanas
+🇻🇳	bandeira: Vietnã
+🇻🇺	bandeira: Vanuatu
+🇼🇫	bandeira: Wallis e Futuna
+🇼🇸	bandeira: Samoa
+🇽🇰	bandeira: Kosovo
+🇾🇪	bandeira: Iêmen
+🇾🇹	bandeira: Mayotte
+🇿🇦	bandeira: África do Sul
+🇿🇲	bandeira: Zâmbia
+🇿🇼	bandeira: Zimbábue
+🏴󠁧󠁢󠁥󠁮󠁧󠁿	bandeira: Inglaterra
+🏴󠁧󠁢󠁳󠁣󠁴󠁿	bandeira: Escócia
+🏴󠁧󠁢󠁷󠁬󠁳󠁿	bandeira: País de Gales

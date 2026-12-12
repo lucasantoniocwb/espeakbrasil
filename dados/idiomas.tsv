@@ -1,0 +1,135 @@
+# Gerado por ferramentas/idiomas/GerarIdiomas.java a partir de dados/idiomas.txt.
+# nome do eSpeak, idioma, país, variante, idioma em 3 letras, país em 3 letras
+af	af			afr	
+am	am			amh	
+an	an			arg	
+ar	ar			ara	
+as	as			asm	
+az	az			aze	
+ba	ba			bak	
+be	be			bel	
+bg	bg			bul	
+bn	bn			ben	
+bpy	bpy			bpy	
+bs	bs			bos	
+ca	ca			cat	
+ca-ba	ca	BA		cat	BIH
+ca-va	ca	VA		cat	VAT
+cmn	zh			zho	
+cs	cs			ces	
+cv	cv			chv	
+cy	cy			cym	
+da	da			dan	
+de	de			deu	
+el	el			ell	
+en-029	en	JM		eng	JAM
+en-gb	en	GB		eng	GBR
+en-gb-scotland	en	GB	scotland	eng	GBR
+en-gb-x-gbclan	en	GB	gbclan	eng	GBR
+en-gb-x-gbcwmd	en	GB	gbcwmd	eng	GBR
+en-gb-x-rp	en	GB	rp	eng	GBR
+en-us	en	US		eng	USA
+en-us-nyc	en	US	nyc	eng	USA
+eo	eo			epo	
+es	es			spa	
+es-419	es	MX		spa	MEX
+et	et			est	
+eu	eu			eus	
+fa	fa			fas	
+fi	fi			fin	
+fo	fo			fao	
+fr-be	fr	BE		fra	BEL
+fr-ch	fr	CH		fra	CHE
+fr-fr	fr	FR		fra	FRA
+ga	ga			gle	
+gd	gd			gla	
+gn	gn			grn	
+grc	grc			grc	
+gu	gu			guj	
+hak	hak			hak	
+haw	haw			haw	
+he	he			heb	
+hi	hi			hin	
+hr	hr			hrv	
+ht	ht			hat	
+hu	hu			hun	
+hy	hy			hye	
+hyw	hyw			hyw	
+ia	ia			ina	
+id	id			ind	
+io	io			ido	
+is	is			isl	
+it	it			ita	
+ja	ja			jpn	
+jbo	jbo			jbo	
+ka	ka			kat	
+kaa	kaa			kaa	
+kk	kk			kaz	
+kl	kl			kal	
+kn	kn			kan	
+ko	ko			kor	
+kok	kok			kok	
+ku	ku			kur	
+ky	ky			kir	
+la	la			lat	
+lb	lb			ltz	
+lfn	lfn			lfn	
+lt	lt			lit	
+ltg	ltg			ltg	
+lv	lv			lav	
+mi	mi			mri	
+mk	mk			mkd	
+ml	ml			mal	
+mr	mr			mar	
+ms	ms			msa	
+mt	mt			mlt	
+mto	mto			mto	
+my	my			mya	
+nb	nb			nob	
+nci	nci			nci	
+ne	ne			nep	
+nl	nl			nld	
+nog	nog			nog	
+om	om			orm	
+or	or			ori	
+pa	pa			pan	
+pap	pap			pap	
+pl	pl			pol	
+pt	pt			por	
+pt-br	pt	BR		por	BRA
+qdb	qdb			qdb	
+qu	qu			que	
+quc	quc			quc	
+qya	qya			qya	
+ro	ro			ron	
+ru	ru			rus	
+ru-cl	ru	CL		rus	CHL
+ru-lv	ru	LV		rus	LVA
+sd	sd			snd	
+shn	shn			shn	
+si	si			sin	
+sjn	sjn			sjn	
+sk	sk			slk	
+sl	sl			slv	
+smj	smj			smj	
+sq	sq			sqi	
+sr	sr			srp	
+sv	sv			swe	
+sw	sw			swa	
+ta	ta			tam	
+te	te			tel	
+th	th			tha	
+ti	ti			tir	
+tk	tk			tuk	
+tn	tn			tsn	
+tr	tr			tur	
+tt	tt			tat	
+ug	ug			uig	
+uk	uk			ukr	
+ur	ur			urd	
+uz	uz			uzb	
+vi	vi			vie	
+vi-vn-x-central	vi	VN	central	vie	VNM
+vi-vn-x-south	vi	VN	south	vie	VNM
+xex	xex			xex	
+yue	zh	HK		zho	HKG

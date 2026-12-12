@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Espeak Brasil. Nenhuma permissão: o aplicativo não usa rede, armazenamento externo
+  nem nada além do próprio mecanismo de voz.
+  Copyright (C) 2026 Lucas Antonio Ferreira de Oliveira. Licença: GPL versão 3 ou posterior.
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application
+        android:allowBackup="false"
+        android:icon="@drawable/icone"
+        android:label="Espeak Brasil"
+        android:theme="@android:style/Theme.DeviceDefault">
+
+        <!-- A tela do aplicativo; também é a tela de ajustes do mecanismo no Android. -->
+        <activity
+            android:name=".Configuracoes"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Informa ao Android os idiomas disponíveis (todos já vêm instalados). -->
+        <activity
+            android:name=".VerificarDados"
+            android:directBootAware="true"
+            android:exported="true"
+            android:theme="@android:style/Theme.NoDisplay">
+            <intent-filter>
+                <action android:name="android.speech.tts.engine.CHECK_TTS_DATA" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+
+        <!-- O mecanismo de voz. Funciona antes do primeiro desbloqueio (directBootAware). -->
+        <service
+            android:name=".Servico"
+            android:directBootAware="true"
+            android:exported="true"
+            android:label="Espeak Brasil">
+            <intent-filter>
+                <action android:name="android.intent.action.TTS_SERVICE" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+            <meta-data
+                android:name="android.speech.tts"
+                android:resource="@xml/tts_engine" />
+        </service>
+    </application>
+</manifest>
